@@ -6,9 +6,10 @@ function CozyBytecode() constructor
 It can also be used to serialize compiled bytecode into a buffer, and save as a file.
 
 # Members
-`bytecode` - Array\<Any\>
 
-An array of bytecode, all of CozyBytecode's methods modify or access this variable.
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `bytecode` | Array\<Any\> | An array of bytecode, all of CozyBytecode's methods modify or access this variable. |
 
 # Methods
 
