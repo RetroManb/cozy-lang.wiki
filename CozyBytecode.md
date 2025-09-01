@@ -17,7 +17,7 @@ It can also be used to serialize compiled bytecode into a buffer, and save as a 
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| value | Any | The value to push onto the end of `bytecode`. |
+| `value` | Any | The value to push onto the end of `bytecode`. |
 
 *Returns:* Undefined
 
@@ -33,7 +33,7 @@ Pops a value from the end of `bytecode`.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| index | Real | The index in the `bytecode` array to get. |
+| `index` | Real | The index in the `bytecode` array to get. |
 
 *Returns:* Any
 
@@ -43,8 +43,8 @@ Gets a value from `bytecode`.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| index | Real | The index in the `bytecode` array to set. |
-| value | Any | The value to put into `bytecode`. |
+| `index` | Real | The index in the `bytecode` array to set. |
+| `value` | Any | The value to put into `bytecode`. |
 
 *Returns:* Undefined
 
@@ -67,9 +67,9 @@ This will throw an error if the array is empty.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| sourceIndex | Real | The source position in the `bytecode` array to take from. |
-| count | Real | The amount of indices to take. |
-| destIndex | Real | The destination position in the `bytecode` array to put. |
+| `sourceIndex` | Real | The source position in the `bytecode` array to take from. |
+| `count` | Real | The amount of indices to take. |
+| `destIndex` | Real | The destination position in the `bytecode` array to put. |
 
 *Returns:* Undefined
 
@@ -79,7 +79,7 @@ Moves a specific chunk of values in the `bytecode` array to another position.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| buffer| Id.Buffer | The buffer to serialize into. |
+| `buffer` | Id.Buffer | The buffer to serialize into. |
 
 *Returns:* Undefined
 
@@ -89,7 +89,7 @@ Serializes the `bytecode` array into the given `buffer`.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| buffer | Id.Buffer | The buffer to de-serialize from. |
+| `buffer` | Id.Buffer | The buffer to de-serialize from. |
 
 *Returns:* Undefined
 
