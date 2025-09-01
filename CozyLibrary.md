@@ -47,3 +47,7 @@ Removes a sub-library from the library if it exists.
 *Returns:* Undefined
 
 Applies the sub-libraries onto `state` if `applyChildren` is true, and applies `func` onto the given `state`. If `func` is a Function and not a CozyFunction, `func` must take in the CozyState as it's only argument. Otherwise the `CozyFunction` will be ran normally.
+
+# See also
+
+- [CozyLibrary](CozyLibrary)
