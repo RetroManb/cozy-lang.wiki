@@ -94,3 +94,7 @@ Serializes the `bytecode` array into the given `buffer`.
 *Returns:* Undefined
 
 De-serializes the given `buffer` into the `bytecode` array.
+
+# See also
+
+- [CozyCompiler](CozyCompiler)
