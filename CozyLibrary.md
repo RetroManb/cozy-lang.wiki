@@ -50,4 +50,4 @@ Applies the sub-libraries onto `state` if `applyChildren` is true, and applies `
 
 # See also
 
-- [CozyLibrary](CozyLibrary)
+- [Libraries](Libraries)
