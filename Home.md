@@ -1,1 +1,1 @@
-Welcome to the cozy-lang wiki!
+Work in progress!
