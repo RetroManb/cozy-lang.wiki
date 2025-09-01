@@ -2,7 +2,7 @@
 function CozyLibrary(name,bytecode) constructor
 ```
 
-*CozyLibrary* is a class for libraries in Cozy, they can be applied to a [CozyState](CozyState) by using [`applyLibrary`](CozyLibrary#applyLibrary)
+*CozyLibrary* is a class for libraries in Cozy, they can be applied to a [CozyState](CozyState) by using [`applyLibrary`](CozyLibrary#applyLibrary). CozyLibraries can also be made using a [CozyLibraryBuilder](CozyLibraryBuilder) struct.
 
 See [Libraries](Libraries) for more information on libraries in Cozy.
 
@@ -50,4 +50,5 @@ Applies the sub-libraries onto `state` if `applyChildren` is true, and applies `
 
 # See also
 
+- [CozyLibraryBuilder](CozyLibraryBuilder)
 - [Libraries](Libraries)
