@@ -4,6 +4,8 @@ function CozyLibraryBuilder(name) constructor
 
 *CozyLibraryBuilder* is a class made to streamline the process for creating a [CozyLibrary](CozyLibrary) struct. All methods except for [`build`](CozyLibraryBuilder#build) returns the same CozyLibraryBuilder struct so that you can chain together function calls.
 
+See [Libraries](Libraries) for more information on libraries in Cozy.
+
 # Parameters
 
 | Name | Type | Description |
@@ -76,3 +78,8 @@ Causes the CozyLibraryBuilder to target nothing.
 *Returns:* Struct.CozyLibrary
 
 Builds the a new CozyLibrary from the settings provided in the CozyLibraryBuilder.
+
+# See also
+
+- [CozyLibrary](CozyLibrary)
+- [Libraries](Libraries)
