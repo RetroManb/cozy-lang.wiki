@@ -1,0 +1,23 @@
+```gml
+function CozyEnvironmentFlags() constructor
+```
+
+*CozyEnvironmentFlags* is a class made to hold [environment flags](Environment#Environment_flags) for a [CozyEnvironment](CozyEnvironment).
+
+See [Environment flags](Environment#Environment_flags) for more information.
+
+# Members
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| operatorOverloading | Boolean | Allow operator overloading? |
+| structLiteralsAreCozyObjects | Boolean | Make CozyObjects instead of structs when creating a struct literal? |
+| alwaysCallParentConstructor | Boolean | Always call the parent constructors on classes? |
+| structGetterSetters | Boolean | Use [COZY_NAME_GET](COZY_NAME_GET) and [COZY_NAME_SET](COZY_NAME_SET) methods on structs when getting/setting a variable from a struct? |
+| importSubLibraries | Boolean | Import a libraries sub-libraries on import? |
+
+# See also
+
+- [CozyEnvironment](CozyEnvironment)
+- [Environment](Environment)
+- [Environment flags](Environment#Environment_flags)
