@@ -2,9 +2,9 @@
 function CozyEnvironmentFlags() constructor
 ```
 
-*CozyEnvironmentFlags* is a class made to hold [environment flags](Environment#Environment_flags) for a [CozyEnvironment](CozyEnvironment).
+*CozyEnvironmentFlags* is a class made to hold [environment flags](Environment#Environment-flags) for a [CozyEnvironment](CozyEnvironment).
 
-See [Environment flags](Environment#Environment_flags) for more information.
+See [Environment flags](Environment#Environment-flags) for more information.
 
 # Members
 
