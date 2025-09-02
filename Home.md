@@ -58,4 +58,7 @@ stdout.Write("Hello, Write!");
 	/// Doesn't print anything
 stdout.Flush();
 	/// Prints Hello, Write!
+
+stderr.WriteLine("Hello, stderr!");
+	/// Doesn't error, but prints Hello, stderr! to standard error
 ```
