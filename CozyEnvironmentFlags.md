@@ -20,4 +20,4 @@ See [Environment flags](Environment#Environment-flags) for more information.
 
 - [CozyEnvironment](CozyEnvironment)
 - [Environment](Environment)
-- [Environment flags](Environment#Environment_flags)
+- [Environment flags](Environment#Environment-flags)
