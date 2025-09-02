@@ -255,7 +255,7 @@ Gets all libraries in a directory and returns an array of them.
 - [CozyLexer](CozyLexer)
 - [CozyState](CozyState)
 - [Environment](Environment)
-- [Environment flags](Environment#Environment_flags)
+- [Environment-flags](Environment#Environment_flags)
 - [Operators](Environment#Operators)
 - [Libraries](Libraries)
 
