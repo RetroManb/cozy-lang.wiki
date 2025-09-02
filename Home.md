@@ -16,7 +16,11 @@ Thank you to @katsaii for creating Catspeak as it *heavily* inspired this langua
 - [GML Documentation](GML-Documentation) - Read this for documentation on the GameMaker side.
 - [Cozy Documentation](Cozy-Documentation) - Read this for documentation on the Cozy side.
 
-# Code examples
+# Performance
+
+Performance for Cozy has yet to be directly tested.
+
+# Examples
 
 ## Fizzbuzz
 ```java
