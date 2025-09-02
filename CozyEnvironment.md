@@ -15,7 +15,7 @@ See [Environment](Environment) for more information.
 | `stdoutFlush` | Function | Called when `stdout.Flush`, `stdout.WriteLine` or `print` is called in Cozy, or if the environment's respective `stdoutWriteLine` method is called.<br/>See [Input Output](Environment#Input-Output) for more information. |
 | `stderrFlush` | Function | Called when `stderr.Flush`, `stderr.WriteLine` or `print` is called in Cozy, or if the environment's respective `stderrWriteLine` method is called.<br/>See [Input Output](Environment#Input-Output) for more information. |
 | `fileExists` | Function | Called when the environment needs to find a file, [`include` directives](include-directive) and the environment's [`assertFileExists`](CozyEnvironment#assertFileExists) method utilize this function. By default, if `allowedDirectives` has a length more than 0, and doesn't find `fname`, the function will return `false`.<br/>See [Input Output](Environment#Input-Output) for more information.<br/><br/>**Parameters**<br/>`fname` - `String`<br/><br/>*Returns:* Boolean |
-| `bannedNames` | Array\<String\> | An array of banned names that `lexer` cannot find as an identifier during tokenization. |
+| <p id="bannednames"></p>`bannedNames` | Array\<String\> | An array of banned names that `lexer` cannot find as an identifier during tokenization. |
 | `allowedDirectories` | Array\<String\> | An array of directories the environment is allowed to access. |
 | `validOperators` | Array\<String\> | An array of valid infix operators. |
 | `validPrefixOperators` | Array\<String\> | An array of valid prefix operators. |
