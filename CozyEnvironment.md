@@ -2,7 +2,7 @@
 function CozyEnvironment() constructor
 ```
 
-*CozyEnvironment* is a class that an [environment](Environment) for Cozy, it holds general information about operators, and [feature flags](Environment#Environment_flags).
+*CozyEnvironment* is a class that an [environment](Environment) for Cozy, it holds general information about operators, and [feature flags](Environment#Environment-flags).
 
 See [Environment](Environment) for more information.
 
