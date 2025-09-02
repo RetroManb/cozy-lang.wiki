@@ -11,8 +11,8 @@
 
 Thank you to @katsaii for creating Catspeak as it *heavily* inspired this language's features and how it works internally.
 
-- [GML Documentation](GML_Documentation) - Read this for documentation on the GameMaker side.
-- [Cozy Documentation](Cozy_Documentation) - Read this for documentation on the Cozy side.
+- [GML Documentation](GML-Documentation) - Read this for documentation on the GameMaker side.
+- [Cozy Documentation](Cozy-Documentation) - Read this for documentation on the Cozy side.
 
 # Code examples
 
