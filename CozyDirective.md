@@ -27,3 +27,9 @@ See [Directives](Directives) for more information on directives.
 *Returns:* Struct.CozyNode
 
 A static version of `modifyNode` that a CozyParser calls after parsing to call `modifyNode` on for `node` and its children if `modifyNodeChildren` is true.
+
+# See also
+
+- [CozyEnvironment](CozyEnvironment)
+- [CozyParser](CozyParser)
+- [Directives](Directives)
