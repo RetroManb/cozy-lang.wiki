@@ -7,6 +7,8 @@
     src="https://github.com/RetroManb/cozy-lang/blob/main/logo.png">
 </picture>
 
+> *This wiki is unfinished*
+
 *Cozy* is a programming language that's like the weird hybrid of majorly [Catspeak](https://github.com/katsaii/catspeak-lang) (by [@katsaii](https://github.com/katsaii)), Lua, C#, Java, Javascript, and other languages. Cozy is for use in GameMaker projects to embed scripts into a game.
 
 Thank you to @katsaii for creating Catspeak as it *heavily* inspired this language's features and how it works internally.
