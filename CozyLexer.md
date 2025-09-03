@@ -96,6 +96,12 @@ Gets the token at `tokenIndex` in the `tokens` array while acknowledging COZY_TO
 
 Gets the token at `tokenIndex` in the `tokens` array while acknowledging COZY_TOKEN.EOL tokens, and updates `tokenIndex`.
 
+## `resetToStart`
+
+*Returns:* Undefined
+
+Sets `tokenIndex` to 0.
+
 ## `remove`
 
 | Name | Type | Description |
