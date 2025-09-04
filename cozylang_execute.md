@@ -35,3 +35,4 @@ If `fn` cannot be ran, this function will return that it was unsuccessful and ha
 - [CozyFunction](CozyFunction)
 - [CozyState](CozyState)
 - [is_cozyfunc](is_cozyfunc)
+- [cozylang_try_execute](cozylang_try_execute)
