@@ -79,3 +79,4 @@ Returns this property as a string.
 - [CozyClass](CozyClass)
 - [CozyObject](CozyObject)
 - [Properties](Classes#Properties)
+- [is_cozyproperty](is_cozyproperty)
