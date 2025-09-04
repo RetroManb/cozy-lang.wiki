@@ -44,8 +44,6 @@ Returns the current body's CozyBodyInfo struct.
 
 Pops a CozyBodyInfo from the end of the `bodyInfoStack` array.
 
-<!-- Need to add all the compile* methods, not doing that right now LOL -->
-
 ## `compile`
 
 | Name | Type | Description |
