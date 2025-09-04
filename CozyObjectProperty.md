@@ -58,7 +58,7 @@ Throws an error if there is no getter or if there was nothing returned.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `args` | Array\<String\> | The name of the modifier to check. |
-| `state` | [Struct.CozyState](CozyState) | The execute the getter. |
+| `state` | Struct.CozyState | The execute the getter. |
 
 *Returns:* Any
 
