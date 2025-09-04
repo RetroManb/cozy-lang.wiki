@@ -14,7 +14,7 @@ See [Objects](Objects) for more information.
 | ---- | ---- | ----------- |
 | `variables` | Struct | A struct of this object's variables. |
 | `properties` | Struct | A struct of this object's [properties](CozyObjectProperty). |
-| `operators` | Struct | A struct of this object's overloaded infix operators. See [Operators](Environment#Operators). |
+| `operators` | Struct | A struct of this object's overloaded infix operators.<br/>See [Operators](Operators) for more information. |
 | `prefixOperators` | Struct | A struct of this object's overloaded prefix operators. |
 | `postfixOperators` | Struct | A struct of this object's overloaded postfix operators. |
 | `class` | Struct.CozyClass | The class this object is an instance of. Defaults to `global.cozylang.baseClass`. |
