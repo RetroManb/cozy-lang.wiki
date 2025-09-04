@@ -4,6 +4,8 @@ function CozyClass(name,constructorFn,destructorFn,parentName,isStrict,modifiers
 
 *CozyClass* is a class that defines a class in Cozy.
 
+The way that classes get their parent class is currently weird and can cause undefined behavior if classes are not handled with care and may be changed in the future.
+
 See [Classes](Classes) for more information.
 
 # Parameters
@@ -65,6 +67,8 @@ Checks if the given `object` is an instance of this class.
 *Returns:* Struct.CozyClass OR Undefined
 
 Gets the parents class with the given `state` and the classes `parentName`.
+
+This will error when the class gotten has the `final` modifier.
 
 # `getStatic`
 
