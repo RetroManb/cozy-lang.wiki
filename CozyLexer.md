@@ -131,3 +131,4 @@ Finds the line and column a specific `index` is in `codeString`. The return stru
 - [CozyToken](CozyToken)
 - [CozyParser](CozyParser)
 - [COZY_TOKEN](COZY_TOKEN)
+- [COZY_LEXER_STATE](COZY_LEXER_STATE)
