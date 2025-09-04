@@ -24,6 +24,7 @@
 - [`is_cozyobject`](is_cozyobject)
 - [`is_cozyproperty`](is_cozyproperty)
 - [`cozylang_execute`](cozylang_execute)
+- [`cozylang_try_execute`](cozylang_try_execute)
 - [`cozylang_is_truthy`](cozylang_is_truthy)
 
 # Enums
