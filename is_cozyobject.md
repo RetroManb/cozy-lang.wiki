@@ -15,3 +15,4 @@ Checks if a value is a [CozyObject](CozyObject).
 # See also
 
 - [CozyObject](CozyObject)
+- [CozyState](CozyState)
