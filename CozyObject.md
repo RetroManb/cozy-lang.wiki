@@ -152,3 +152,4 @@ Returns the CozyObject as a string.
 - [CozyState](CozyState)
 - [CozyClass](CozyClass)
 - [Objects](Objects)
+- [is_cozyobject](is_cozyobject)
