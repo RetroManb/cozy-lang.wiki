@@ -25,3 +25,4 @@ function CozyToken(type,value,line,col) constructor
 # See also
 
 - [CozyLexer](CozyLexer)
+- [COZY_TOKEN](COZY_TOKEN)
