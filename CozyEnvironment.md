@@ -256,6 +256,6 @@ Gets all libraries in a directory and returns an array of them.
 - [CozyState](CozyState)
 - [Environment](Environment)
 - [Environment flags](Environment#Environment-flags)
-- [Operators](Environment#Operators)
+- [Operators](Operators)
 - [Libraries](Libraries)
 
