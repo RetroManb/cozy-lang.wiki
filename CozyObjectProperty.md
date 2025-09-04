@@ -4,6 +4,8 @@ function CozyObjectProperty(name,object,getter,setter,initializer,modifiers) con
 
 *CozyObjectProperty* is a class that defines an object property for a [CozyObject](CozyObject), it has a getter, setter, and initializer.
 
+A value can be checked if it is a CozyObjectPropertyby using [is_cozyproperty](is_cozyproperty).
+
 See [Properties](Classes#Properties) for more information.
 
 # Parameters
