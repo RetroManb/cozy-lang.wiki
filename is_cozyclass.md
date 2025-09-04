@@ -15,3 +15,4 @@ Checks if a value is a [CozyClass](CozyClass).
 # See also
 
 - [CozyClass](CozyClass)
+- [CozyState](CozyState)
