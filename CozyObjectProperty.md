@@ -23,7 +23,7 @@ See [Properties](Classes#Properties) for more information.
 | ---- | ---- | ----------- |
 | `name` | String | The name of the property. |
 | `object` | Struct.CozyObject | The CozyObject that owns this property. |
-| `getter` | Function OR [Struct.CozyFunction](CozyFunction) OR Undefined | The getter for this property. |
+| `getter` | Function OR Struct.CozyFunction OR Undefined | The getter for this property. |
 | `setter` | Function OR Struct.CozyFunction OR Undefined | The setter for this property. |
 | `initializer` | Function OR Struct.CozyFunction OR Undefined | The initializer for this property. |
 | `modifiers` | Array\<String\> | The modifiers this property has. |
