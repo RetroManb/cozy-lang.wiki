@@ -6,6 +6,8 @@ function CozyClass(name,constructorFn,destructorFn,parentName,isStrict,modifiers
 
 The way that classes get their parent class is currently weird and can cause undefined behavior if classes are not handled with care and may be changed in the future.
 
+A value can be checked if it is a CozyClass by using [is_cozyclass](is_cozyclass).
+
 See [Classes](Classes) for more information.
 
 # Parameters
@@ -113,3 +115,4 @@ Throws an error if an inheritance loop is detected.
 - [CozyObjectProperty](CozyObjectProperty)
 - [CozyFunction](CozyFunction)
 - [Classes](Classes)
+- [is_cozyclass](is_cozyclass)
