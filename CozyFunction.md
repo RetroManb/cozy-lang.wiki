@@ -30,7 +30,7 @@ See [Functions](Functions) for more information.
 
 # Methods
 
-> To run a CozyFunction, see [cozylang_execute](cozylang_execute).
+> To run a CozyFunction, see [cozylang_execute](cozylang_execute) and [CozyState.`runFunction`](CozyState#runFunction).
 
 ## `toString`
 
