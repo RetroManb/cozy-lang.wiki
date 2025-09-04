@@ -16,3 +16,4 @@ Checks if a value can be called by Cozy and [`cozylang_exeucte`](cozylang_execut
 
 - [CozyFunction](CozyFunction)
 - [cozylang_execute](cozylang_execute)
+- [cozylang_is_callable](cozylang_is_callable)
