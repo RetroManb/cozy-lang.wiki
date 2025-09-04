@@ -16,7 +16,7 @@
 - [`CozyObject`](CozyObject)
 - [`CozyFunction`](CozyFunction)
 - [`CozyStackFlag`](CozyStackFlag)
-- [`CozyState`](CozyStackFlag)
+- [`CozyState`](CozyState)
 - [`cozylang_init`](cozylang_init)
 - [`cozylang_is_callable`](cozylang_is_callable)
 - [`is_cozyfunc`](is_cozyfunc)
