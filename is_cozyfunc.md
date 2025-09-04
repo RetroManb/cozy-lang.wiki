@@ -4,7 +4,7 @@ function is_cozyfunc(fn)
 
 *Returns:* Boolean
 
-Checks if a value is a [CozyFunction](CozyFunction)
+Checks if a value is a [CozyFunction](CozyFunction).
 
 # Parameters
 
