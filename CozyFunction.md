@@ -17,6 +17,7 @@ See [Functions](Functions) for more information.
 | `argNames` | Array\<String\> | The names of the function arguments. |
 | `hasParams` | Boolean | Whether or not this function has the `params` keyword. |
 | `target` | Struct.CozyObject | The object this function targets. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. Defaults to undefined. |
 
 # Members
 
@@ -27,6 +28,7 @@ See [Functions](Functions) for more information.
 | `argNames` | Array\<String\> | The names of the function arguments. |
 | `hasParams` | Boolean | Whether or not this function has the `params` keyword. |
 | `target` | Struct.CozyObject | The object this function targets. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. |
 
 # Methods
 
