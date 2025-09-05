@@ -1,5 +1,5 @@
 ```gml
-function CozyClass(name,constructorFn,destructorFn,parentName,isStrict,modifiers,statics,staticProperties) constructor
+function CozyClass(name,constructorFn,destructorFn,parentName,isStrict,modifiers,statics,staticProperties,owner) constructor
 ```
 
 *CozyClass* is a class that defines a class in Cozy.
@@ -22,6 +22,7 @@ See [Classes](Classes) for more information.
 | `modifiers` | Array\<String\> | All of the modifiers this class has. Defaults to an empty array. |
 | `statics` | Struct | A struct of this classes static variables. Defaults to an empty struct. |
 | `staticProperties` | Struct | A struct of this classes static properties. Defaults to an empty struct. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this class. Defaults to undefined. |
 
 # Members
 
@@ -38,6 +39,7 @@ See [Classes](Classes) for more information.
 | `parentName` | String | The name of the class this parent inherits from. |
 | `isStrict` | Boolean | Whether or not of this class is strict. |
 | `modifiers` | Array\<String\> | All of the modifiers this class has. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this class. |
 
 # `hasModifier`
 
