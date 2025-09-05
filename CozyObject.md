@@ -1,5 +1,5 @@
 ```gml
-function CozyObject() constructor
+function CozyObject(owner) constructor
 ```
 
 *CozyObject* is a class that is created by a Cozy script during runtime. They can be created with a [CozyClasses](CozyClass) [`newObject`](CozyClass#newObject) method.
@@ -7,6 +7,12 @@ function CozyObject() constructor
 A value can be checked if it is a CozyObject by using [is_cozyobject](is_cozyobject).
 
 See [Objects](Objects) for more information.
+
+# Parameters
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. |
 
 # Members
 
