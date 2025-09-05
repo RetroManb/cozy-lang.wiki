@@ -12,7 +12,7 @@ See [Objects](Objects) for more information.
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
-| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. Defaults to undefined. |
 
 # Members
 
@@ -25,6 +25,7 @@ See [Objects](Objects) for more information.
 | `postfixOperators` | Struct | A struct of this object's overloaded postfix operators. |
 | `class` | Struct.CozyClass | The class this object is an instance of. Defaults to `global.cozylang.baseClass`. |
 | `isStrict` | Boolean | Whether or not if this object is strict. |
+| `owner` | [Struct.CozyState](CozyState) | The CozyState that created this object. |
 
 # Methods
 
