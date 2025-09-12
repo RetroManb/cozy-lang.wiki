@@ -25,6 +25,7 @@ function CozyLexer(env) constructor
 | `identifierOperators` | Struct | A struct of string values, where the keys will be substituted for their value as a COZY_TOKEN.OPERATOR CozyToken |
 | `invalidIdentifiers` | Array\<String\> | An array of invalid names that cannot be used as identifiers, the lexer will throw an error on tokenization if any name in this array is found.<br/>This array will automatically be filled with the given environment `env`'s [`bannedNames`](CozyEnvironment#bannedNames) array. |
 | `operatorTokens` | Struct | A struct of COZY_TOKEN values, where the keys are operators that will turn into a CozyToken where the type is the same as the value. |
+| `lastFilepath` | String | The last file this lexer tokenized. |
 
 # Methods
 
@@ -32,7 +33,7 @@ function CozyLexer(env) constructor
 
 *Returns:* Undefined
 
-Resets the lexer into a default state, clearing the `tokens` array and calling [`resetToStart`](CozyLexer#resetToStart).
+Resets the lexer into a default state, clears the `tokens` array, clears `lastFilepath`, and calls [`resetToStart`](CozyLexer#resetToStart).
 
 ## `pushToken`
 
