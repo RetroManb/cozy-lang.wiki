@@ -1,5 +1,5 @@
 ```gml
-function CozyClass(name,constructorFn,destructorFn,parentName,isStrict,modifiers,statics,staticProperties,owner) constructor
+function CozyClass(name,staticConstructorFn,constructorFn,destructorFn,parentName,isStrict,modifiers,statics,staticProperties,owner) constructor
 ```
 
 *CozyClass* is a class that defines a class in Cozy.
@@ -15,7 +15,8 @@ See [Classes](Classes) for more information.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `name` | String | The name of this class. |
-| `constructorFn` | Function OR [Struct.CozyFunction](CozyFunction) OR Undefined | The constructor function of this class. Defaults to undefined. |
+| `staticConstructorFn` | Function OR [Struct.CozyFunction](CozyFunction) OR Undefined | The static constructor function of this class. Defaults to undefined. |
+| `constructorFn` | Function OR Struct.CozyFunction OR Undefined | The constructor function of this class. Defaults to undefined. |
 | `destructorFn` | Function OR Struct.CozyFunction OR Undefined | The destructor function of this class. Defaults to undefined. |
 | `parentName` | String | The name of the class this parent inherits from. Defaults to an empty string. |
 | `isStrict` | Boolean | Whether or not of this class is strict. Defaults to false. |
@@ -29,7 +30,8 @@ See [Classes](Classes) for more information.
 | Name | Type | Description |
 | ---- | ---- | ----------- |
 | `name` | String | The name of this class. |
-| `constructorFn` | Function OR [Struct.CozyFunction](CozyFunction) OR Undefined | The constructor function of this class. |
+| `staticConstructorFn` | Function OR [Struct.CozyFunction](CozyFunction) OR Undefined | The static constructor function of this class. Defaults to undefined. |
+| `constructorFn` | Function OR Struct.CozyFunction OR Undefined | The constructor function of this class. |
 | `destructorFn` | Function OR Struct.CozyFunction OR Undefined | The destructor function of this class. |
 | `functions` | Struct | A struct of [CozyFunctions](CozyFunction) this class has. |
 | `properties` | Struct | A struct of CozyFunctions this class has. |
@@ -41,7 +43,9 @@ See [Classes](Classes) for more information.
 | `modifiers` | Array\<String\> | All of the modifiers this class has. |
 | `owner` | [Struct.CozyState](CozyState) | The CozyState that created this class. |
 
-# `hasModifier`
+# Methods
+
+## `hasModifier`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -51,7 +55,7 @@ See [Classes](Classes) for more information.
 
 Checks if a modifier named `name` is in the `modifiers` array.
 
-# `objectIsInstance`
+## `objectIsInstance`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -62,7 +66,7 @@ Checks if a modifier named `name` is in the `modifiers` array.
 
 Checks if the given `object` is an instance of this class.
 
-# `getParentClass`
+## `getParentClass`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -74,7 +78,7 @@ Gets the parents class with the given `state` and the classes `parentName`.
 
 This will error when the class gotten has the `final` modifier.
 
-# `getStatic`
+## `getStatic`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -85,7 +89,7 @@ This will error when the class gotten has the `final` modifier.
 
 Gets a static variable in the class with the given `name` and `state`.
 
-# `setStatic`
+## `setStatic`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -97,7 +101,7 @@ Gets a static variable in the class with the given `name` and `state`.
 
 Sets a static variable in the class with the given `name` and `state`.
 
-# `newObject`
+## `newObject`
 
 | Name | Type | Description |
 | ---- | ---- | ----------- |
@@ -109,6 +113,12 @@ Sets a static variable in the class with the given `name` and `state`.
 Creates a new CozyObject with this class.
 
 Throws an error if an inheritance loop is detected.
+
+## `staticInit`
+
+*Returns:* Undefined
+
+Initializes a class.
 
 # See also
 
