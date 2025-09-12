@@ -131,6 +131,17 @@ Calls `stderrFlush` with `text` as it's argument if it is a function.
 
 Throws `exception` if `fileExists` returns false with `path`.
 
+## `getPath`
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| path | String | The path to get. |
+| current | String | The current path.<br/>This is optional. |
+
+*Returns:* String
+
+Gets a path with support for relative paths.
+
 ## `isNameBanned`
 
 | Name | Type | Description |
