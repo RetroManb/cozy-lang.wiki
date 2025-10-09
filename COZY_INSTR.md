@@ -68,7 +68,7 @@ enum COZY_INSTR
 | `DELETE_OBJECT` | 0 | `59` | Deletes the object at the top of the stack. |
 | `BOOL_COERCE` | 0 | `60` | Coerces a value on the stack into a boolean and pushes it. |
 | `WRAP_CLASS` | 0 | `61` | Creates a class based on values in the stack and pushes it. |
-| `PUSH_STACKFLAG` | 0 | `62` | Pushes a [CozyStackFlag](stack flag) onto the stack. |
+| `PUSH_STACKFLAG` | 0 | `62` | Pushes a [stack flag](CozyStackFlag) onto the stack. |
 | `CLASS_INIT_STATIC` | 0 | `63` | Initializes a class after declaration. |
 | `__SIZE__` | N/A | `64` | The amount of instructions. |
 
