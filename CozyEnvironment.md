@@ -239,6 +239,16 @@ Adds `library` into `libraries` with the key of `name`. If `name` already exists
 
 Gets a CozyLibrary based on it's full path. This will throw an error if the library doesn't exist.
 
+## `removeLibrary`
+
+| Name | Type | Description |
+| ---- | ---- | ----------- |
+| name | String | The name of the library to remove. |
+
+*Returns:* Undefined
+
+Removes a CozyLibrary from the `libraries` struct.
+
 ## `newLibraryFromDirectory`
 
 | Name | Type | Description |
