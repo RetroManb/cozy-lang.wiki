@@ -2,7 +2,7 @@
 enum COZY_STACKFLAG
 ```
 
-*COZY_STACKFLAG* is an enum that defines the types of [CozyStackFlag](stack flags) in Cozy.
+*COZY_STACKFLAG* is an enum that defines the types of [stack flags](CozyStackFlag) in Cozy.
 
 | Name | Value | Description |
 | ---- | ----- | ----------- |
