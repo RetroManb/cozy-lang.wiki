@@ -15,6 +15,7 @@ See [Environment flags](Environment#Environment-flags) for more information.
 | `alwaysCallParentConstructor` | Boolean | Always call the parent constructors on classes? |
 | `structGetterSetters` | Boolean | Use [COZY_NAME_GET](COZY_NAME_GET) and [COZY_NAME_SET](COZY_NAME_SET) methods on structs when getting/setting a variable from a struct? |
 | `importSubLibraries` | Boolean | Import a libraries sub-libraries on import? |
+| `structsBypassRawAccess` | Boolean | Do structs bypass rawget and rawset methods? |
 
 # See also
 
