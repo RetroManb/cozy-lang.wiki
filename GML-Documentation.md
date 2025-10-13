@@ -1,3 +1,8 @@
+# Cozy Installation
+1. Grab a `.yymps` release of Cozy from this [GitHub's releases](https://github.com/RetroManb/cozy-lang/releases).
+2. Open a GameMaker project and import all from the downloaded package using the "Import Local Package" tool.
+3. Boom, you have Cozy. Check the [Cozy Documentation](Cozy-Documentation) to see language specifications.
+
 # Functions 
 - [`CozyBytecode`](CozyBytecode)
 - [`CozyBodyInfo`](CozyBodyInfo)
